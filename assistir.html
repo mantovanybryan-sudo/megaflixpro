@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assistir — MEGA FLIX PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="assistir">
+
+  <header class="header is-scrolled" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark" id="logoMark"></span>
+        <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Início</a>
+        <a href="catalogo.html?tipo=filme" data-nav="filmes">Filmes</a>
+        <a href="catalogo.html?tipo=serie" data-nav="series">Séries</a>
+        <a href="catalogo.html" data-nav="catalogo">Explorar</a>
+      </nav>
+      <div class="header__actions">
+        <form class="search-box" id="searchForm" role="search">
+          <span id="searchIcon"></span>
+          <input type="search" id="searchInput" placeholder="Buscar filmes, séries..." aria-label="Buscar" />
+        </form>
+        <a class="icon-btn" href="catalogo.html?tipo=serie" aria-label="Séries" id="icoTv"></a>
+        <a class="icon-btn" href="busca.html" aria-label="Buscar" id="icoSearch"></a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Início</a>
+    <a href="catalogo.html?tipo=filme">Filmes</a>
+    <a href="catalogo.html?tipo=serie">Séries</a>
+    <a href="catalogo.html">Explorar catálogo</a>
+    <a href="busca.html">Buscar</a>
+  </div>
+
+  <main class="container">
+    <div class="watch-head">
+      <a class="watch-head__back" href="javascript:history.back()"><span id="backIcon"></span> Voltar</a>
+    </div>
+
+    <div class="watch-title" id="watchTitle"></div>
+
+    <div class="player">
+      <video id="video" poster="" preload="metadata" controls playsinline>
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4" />
+        Seu navegador não suporta a reprodução de vídeo.
+      </video>
+      <div class="player__overlay" id="playerOverlay">
+        <div class="player__big-play"><span id="bigPlay"></span></div>
+      </div>
+      <div class="player__notice" id="playerNotice" style="opacity:.55"></div>
+    </div>
+
+    <div class="player-controls">
+      <div class="control-group">
+        <span>Áudio</span>
+        <div class="seg" id="audioSeg">
+          <button class="is-active">Dublado</button>
+          <button>Legendado</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span>Servidor</span>
+        <div class="seg" id="serverSeg">
+          <button class="is-active">Mega 1</button>
+          <button>Mega 2</button>
+          <button>Backup</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span>Qualidade</span>
+        <div class="seg" id="qualitySeg">
+          <button>1080p</button>
+          <button class="is-active">Auto</button>
+          <button>4K</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-grid" style="margin-top:2.4rem">
+      <div>
+        <h3 class="block-title">Sinopse</h3>
+        <p style="color:var(--muted)" id="watchDesc"></p>
+      </div>
+      <aside>
+        <img src="" alt="" id="watchPoster" style="width:100%;border-radius:14px;border:1px solid var(--line)" />
+      </aside>
+    </div>
+  </main>
+
+  <div id="watchRelated"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>© 2026 MEGA FLIX PRO. Todos os direitos reservados.</span>
+        <span>Vídeo de demonstração de domínio público.</span>
+      </div>
+      <div class="footer__disclaimer">
+        O player acima reproduz um vídeo de exemplo em domínio público apenas para demonstrar a interface.
+        MEGA FLIX PRO é um projeto de demonstração com catálogo fictício.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

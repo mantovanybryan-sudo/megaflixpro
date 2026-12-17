@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEGA FLIX PRO — Filmes e Séries em HD</title>
+  <meta name="description" content="MEGA FLIX PRO — seu catálogo completo para assistir filmes e séries online em alta definição. Lançamentos, clássicos e sucessos dublados e legendados." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="MEGA FLIX PRO — início">
+        <span class="logo__mark" id="logoMark"></span>
+        <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Início</a>
+        <a href="catalogo.html?tipo=filme" data-nav="filmes">Filmes</a>
+        <a href="catalogo.html?tipo=serie" data-nav="series">Séries</a>
+        <a href="catalogo.html" data-nav="catalogo">Explorar</a>
+      </nav>
+
+      <div class="header__actions">
+        <form class="search-box" id="searchForm" role="search">
+          <span id="searchIcon"></span>
+          <input type="search" id="searchInput" placeholder="Buscar filmes, séries..." aria-label="Buscar" />
+        </form>
+        <a class="icon-btn" href="catalogo.html?tipo=serie" aria-label="Séries" id="icoTv"></a>
+        <a class="icon-btn" href="busca.html" aria-label="Buscar em página" id="icoSearch"></a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Início</a>
+    <a href="catalogo.html?tipo=filme">Filmes</a>
+    <a href="catalogo.html?tipo=serie">Séries</a>
+    <a href="catalogo.html">Explorar catálogo</a>
+    <a href="busca.html">Buscar</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div id="heroSlides"></div>
+    <div class="hero__nav" id="heroDots"></div>
+  </section>
+
+  <!-- FILEIRAS -->
+  <main>
+    <div id="rows"></div>
+
+    <!-- GÊNEROS -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Navegue por gênero</h2>
+        </div>
+        <div class="chips" id="genreChips"></div>
+      </div>
+    </section>
+
+    <!-- PROPOSTA -->
+    <section class="section" style="padding-top:3rem">
+      <div class="container">
+        <div class="info-grid">
+          <div>
+            <h2 class="section__title" style="margin-bottom:1rem">Seu catálogo completo em HD</h2>
+            <p style="color:var(--muted);font-size:1.02rem;max-width:640px">
+              O MEGA FLIX PRO reúne lançamentos do cinema, sucessos da TV e clássicos em um só lugar.
+              Explore sinopses, avaliações e detalhes técnicos de cada produção, em versões
+              <b style="color:var(--text)">dublada</b> e <b style="color:var(--text)">legendada</b>, com player integrado e seleção de servidor.
+            </p>
+          </div>
+          <aside class="specs">
+            <div class="specs__row"><span>Títulos no catálogo</span><span id="statTotal">20</span></div>
+            <div class="specs__row"><span>Qualidade máxima</span><span>4K Ultra HD</span></div>
+            <div class="specs__row"><span>Áudio</span><span>Dublado · Legendado</span></div>
+            <div class="specs__row"><span>Acesso</span><span>Sem cadastro</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="logo" href="index.html">
+            <span class="logo__mark" id="logoMark2"></span>
+            <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+          </a>
+          <p>O catálogo completo de filmes e séries em alta definição. Descubra, organize e assista onde quiser.</p>
+          <div class="footer__social">
+            <a class="icon-btn" href="#" aria-label="Comunidade" id="socChat"></a>
+            <a class="icon-btn" href="#" aria-label="Contato" id="socMail"></a>
+            <a class="icon-btn" href="#" aria-label="Novidades" id="socBell"></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navegar</h4>
+          <a href="index.html">Início</a>
+          <a href="catalogo.html?tipo=filme">Filmes</a>
+          <a href="catalogo.html?tipo=serie">Séries</a>
+          <a href="catalogo.html">Explorar</a>
+        </div>
+        <div class="footer__col">
+          <h4>Gêneros</h4>
+          <a href="catalogo.html?genero=A%C3%A7%C3%A3o">Ação</a>
+          <a href="catalogo.html?genero=Terror">Terror</a>
+          <a href="catalogo.html?genero=Com%C3%A9dia">Comédia</a>
+          <a href="catalogo.html?genero=Drama">Drama</a>
+        </div>
+        <div class="footer__col">
+          <h4>Institucional</h4>
+          <a href="#">Sobre</a>
+          <a href="#">Termos de uso</a>
+          <a href="#">Privacidade</a>
+          <a href="#">Contato</a>
+        </div>
+      </div>
+      <div class="footer__disclaimer">
+        MEGA FLIX PRO é um projeto de demonstração. Todo o catálogo apresentado é fictício e os títulos exibidos
+        são criações originais usadas apenas para fins de portfólio. Não hospedamos nem distribuímos conteúdo de terceiros.
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 MEGA FLIX PRO. Todos os direitos reservados.</span>
+        <span>Feito com foco em experiência do usuário.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

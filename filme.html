@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalhes — MEGA FLIX PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="filme">
+
+  <header class="header is-scrolled" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark" id="logoMark"></span>
+        <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Início</a>
+        <a href="catalogo.html?tipo=filme" data-nav="filmes">Filmes</a>
+        <a href="catalogo.html?tipo=serie" data-nav="series">Séries</a>
+        <a href="catalogo.html" data-nav="catalogo">Explorar</a>
+      </nav>
+      <div class="header__actions">
+        <form class="search-box" id="searchForm" role="search">
+          <span id="searchIcon"></span>
+          <input type="search" id="searchInput" placeholder="Buscar filmes, séries..." aria-label="Buscar" />
+        </form>
+        <a class="icon-btn" href="catalogo.html?tipo=serie" aria-label="Séries" id="icoTv"></a>
+        <a class="icon-btn" href="busca.html" aria-label="Buscar" id="icoSearch"></a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Início</a>
+    <a href="catalogo.html?tipo=filme">Filmes</a>
+    <a href="catalogo.html?tipo=serie">Séries</a>
+    <a href="catalogo.html">Explorar catálogo</a>
+    <a href="busca.html">Buscar</a>
+  </div>
+
+  <section class="detail-hero" id="detailHero"></section>
+  <section class="detail-body" id="detailBody"></section>
+
+  <div id="related"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="logo" href="index.html">
+            <span class="logo__mark" id="logoMark2"></span>
+            <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+          </a>
+          <p>O catálogo completo de filmes e séries em alta definição.</p>
+          <div class="footer__social">
+            <a class="icon-btn" href="#" aria-label="Comunidade" id="socChat"></a>
+            <a class="icon-btn" href="#" aria-label="Contato" id="socMail"></a>
+            <a class="icon-btn" href="#" aria-label="Novidades" id="socBell"></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navegar</h4>
+          <a href="index.html">Início</a>
+          <a href="catalogo.html?tipo=filme">Filmes</a>
+          <a href="catalogo.html?tipo=serie">Séries</a>
+          <a href="catalogo.html">Explorar</a>
+        </div>
+        <div class="footer__col">
+          <h4>Gêneros</h4>
+          <a href="catalogo.html?genero=A%C3%A7%C3%A3o">Ação</a>
+          <a href="catalogo.html?genero=Terror">Terror</a>
+          <a href="catalogo.html?genero=Drama">Drama</a>
+          <a href="catalogo.html?genero=Fic%C3%A7%C3%A3o%20Cient%C3%ADfica">Ficção</a>
+        </div>
+        <div class="footer__col">
+          <h4>Institucional</h4>
+          <a href="#">Sobre</a>
+          <a href="#">Termos de uso</a>
+          <a href="#">Privacidade</a>
+          <a href="#">Contato</a>
+        </div>
+      </div>
+      <div class="footer__disclaimer">
+        MEGA FLIX PRO é um projeto de demonstração. Todo o catálogo apresentado é fictício e os títulos exibidos
+        são criações originais usadas apenas para fins de portfólio.
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 MEGA FLIX PRO. Todos os direitos reservados.</span>
+        <span>Feito com foco em experiência do usuário.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

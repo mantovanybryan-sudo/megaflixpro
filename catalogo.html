@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorar catálogo — MEGA FLIX PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="catalogo">
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark" id="logoMark"></span>
+        <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Início</a>
+        <a href="catalogo.html?tipo=filme" data-nav="filmes">Filmes</a>
+        <a href="catalogo.html?tipo=serie" data-nav="series">Séries</a>
+        <a href="catalogo.html" data-nav="catalogo">Explorar</a>
+      </nav>
+      <div class="header__actions">
+        <form class="search-box" id="searchForm" role="search">
+          <span id="searchIcon"></span>
+          <input type="search" id="searchInput" placeholder="Buscar filmes, séries..." aria-label="Buscar" />
+        </form>
+        <a class="icon-btn" href="catalogo.html?tipo=serie" aria-label="Séries" id="icoTv"></a>
+        <a class="icon-btn" href="busca.html" aria-label="Buscar" id="icoSearch"></a>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Início</a>
+    <a href="catalogo.html?tipo=filme">Filmes</a>
+    <a href="catalogo.html?tipo=serie">Séries</a>
+    <a href="catalogo.html">Explorar catálogo</a>
+    <a href="busca.html">Buscar</a>
+  </div>
+
+  <main class="container">
+    <div class="page-head">
+      <h1>Explorar catálogo</h1>
+      <p>Filtre por tipo, gênero e ordenação para encontrar o que assistir agora.</p>
+    </div>
+
+    <div class="filters">
+      <div class="filter-group">
+        <span>Tipo</span>
+        <div class="chips" id="filterTipos"></div>
+      </div>
+      <div class="filter-group">
+        <span>Ordenar por</span>
+        <label class="field">
+          <select id="ordSelect">
+            <option value="relevancia">Relevância</option>
+            <option value="nota">Melhor avaliados</option>
+            <option value="ano">Mais recentes</option>
+            <option value="az">A – Z</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="filter-group" style="margin-bottom:1.8rem">
+      <span>Gênero</span>
+      <div class="chips" id="filterGeneros"></div>
+    </div>
+
+    <p class="result-count" id="count"></p>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>© 2026 MEGA FLIX PRO. Todos os direitos reservados.</span>
+        <span>Catálogo fictício para fins de demonstração.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

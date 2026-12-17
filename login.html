@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — MEGA FLIX PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/login.css" />
+  <script src="js/auth.js"></script>
+</head>
+<body data-page="login" class="login-body">
+
+  <div class="login-bg" aria-hidden="true">
+    <img class="login-bg__img"
+      src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=cinematic%20dark%20movie%20theater%20seats%20facing%20a%20glowing%20screen%2C%20dramatic%20red%20and%20blue%20light%2C%20moody%20atmosphere%2C%20no%20text&image_size=landscape_16_9"
+      alt="" />
+    <div class="login-bg__scrim"></div>
+    <span class="login-blob login-blob--a"></span>
+    <span class="login-blob login-blob--b"></span>
+  </div>
+
+  <main class="login-wrap">
+    <section class="login-card">
+      <a class="login-brand" href="index.html">
+        <span class="logo__mark" id="loginLogo"></span>
+        <span class="logo__text">MEGA FLIX <span>PRO</span></span>
+      </a>
+
+      <h1 class="login-title" id="loginTitle">Bem-vindo de volta</h1>
+      <p class="login-sub" id="loginSub">Entre para continuar assistindo aos seus títulos.</p>
+
+      <div class="login-tabs" id="loginTabs" role="tablist">
+        <button class="login-tab is-active" data-tab="login" role="tab" type="button">Entrar</button>
+        <button class="login-tab" data-tab="register" role="tab" type="button">Criar conta</button>
+        <span class="login-tabs__ind" aria-hidden="true"></span>
+      </div>
+
+      <!-- LOGIN -->
+      <form class="login-form is-active" id="formLogin" data-panel="login" novalidate>
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="mail"></span>
+          <input type="email" id="loginEmail" placeholder=" " autocomplete="email" />
+          <span class="field-input__label">E-mail</span>
+        </label>
+        <p class="field-error" data-for="loginEmail"></p>
+
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="lock"></span>
+          <input type="password" id="loginPass" placeholder=" " autocomplete="current-password" />
+          <span class="field-input__label">Senha</span>
+          <button type="button" class="field-input__toggle" data-toggle="loginPass" aria-label="Mostrar senha"></button>
+        </label>
+        <p class="field-error" data-for="loginPass"></p>
+
+        <div class="login-row">
+          <label class="check">
+            <input type="checkbox" id="remember" checked />
+            <span class="check__box"></span>
+            <span class="check__label">Lembrar de mim</span>
+          </label>
+          <a class="login-link" href="#" id="forgot">Esqueci a senha</a>
+        </div>
+
+        <button type="submit" class="btn btn--primary login-submit" id="loginBtn">
+          <span class="login-submit__txt">Entrar</span>
+        </button>
+      </form>
+
+      <!-- REGISTRO -->
+      <form class="login-form" id="formRegister" data-panel="register" novalidate>
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="user"></span>
+          <input type="text" id="regName" placeholder=" " autocomplete="name" />
+          <span class="field-input__label">Nome completo</span>
+        </label>
+        <p class="field-error" data-for="regName"></p>
+
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="mail"></span>
+          <input type="email" id="regEmail" placeholder=" " autocomplete="email" />
+          <span class="field-input__label">E-mail</span>
+        </label>
+        <p class="field-error" data-for="regEmail"></p>
+
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="lock"></span>
+          <input type="password" id="regPass" placeholder=" " autocomplete="new-password" />
+          <span class="field-input__label">Senha</span>
+          <button type="button" class="field-input__toggle" data-toggle="regPass" aria-label="Mostrar senha"></button>
+        </label>
+        <div class="strength" id="strength" aria-hidden="true">
+          <span class="strength__bar"></span>
+          <span class="strength__bar"></span>
+          <span class="strength__bar"></span>
+          <span class="strength__bar"></span>
+        </div>
+        <p class="strength__label" id="strengthLabel"></p>
+        <p class="field-error" data-for="regPass"></p>
+
+        <label class="field-input">
+          <span class="field-input__icon" data-icon="lock"></span>
+          <input type="password" id="regPass2" placeholder=" " autocomplete="new-password" />
+          <span class="field-input__label">Confirmar senha</span>
+          <button type="button" class="field-input__toggle" data-toggle="regPass2" aria-label="Mostrar senha"></button>
+        </label>
+        <p class="field-error" data-for="regPass2"></p>
+
+        <label class="check check--terms">
+          <input type="checkbox" id="terms" />
+          <span class="check__box"></span>
+          <span class="check__label">Concordo com os <a class="login-link" href="#">Termos</a> e a <a class="login-link" href="#">Privacidade</a>.</span>
+        </label>
+        <p class="field-error" data-for="terms"></p>
+
+        <button type="submit" class="btn btn--primary login-submit" id="registerBtn">
+          <span class="login-submit__txt">Criar minha conta</span>
+        </button>
+      </form>
+
+      <div class="login-divider"><span>ou continue com</span></div>
+
+      <div class="login-social">
+        <button type="button" class="social-btn" data-social="Google" aria-label="Entrar com Google"></button>
+        <button type="button" class="social-btn" data-social="Apple" aria-label="Entrar com Apple"></button>
+        <button type="button" class="social-btn" data-social="Facebook" aria-label="Entrar com Facebook"></button>
+      </div>
+
+      <p class="login-foot">
+        Projeto de demonstração — nenhuma credencial real é necessária. Qualquer e-mail e senha válidos funcionam.
+      </p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
